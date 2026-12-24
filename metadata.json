@@ -1,0 +1,6 @@
+{
+  "name": "CodeGuard AI – Intelligent Python Code Reviewer",
+  "description": "AI-powered Python code reviewer combining safe AST static analysis and Google Gemini feedback with user authentication, review history, and an exportable Flask + SQLite project ZIP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
